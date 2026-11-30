@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="sz1SFRiEcNT70I-zzahh">
+    <mxGraphModel dx="1888" dy="1129" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-1" parent="1" style="swimlane;startSize=40;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;html=1;whiteSpace=wrap;" value="1. ACQUISITION&amp;nbsp;" vertex="1">
+          <mxGeometry height="720" width="260" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-2" parent="s3k5LqJZHsPbDdqLeqvf-1" style="swimlane;startSize=28;fillColor=#ffffff;strokeColor=#82b366;rounded=1;html=1;" value="Capteurs&amp;nbsp;" vertex="1">
+          <mxGeometry height="240" width="220" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-3" parent="s3k5LqJZHsPbDdqLeqvf-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Humidité du sol&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="20" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-4" parent="s3k5LqJZHsPbDdqLeqvf-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Température / Humidité air&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="20" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-5" parent="s3k5LqJZHsPbDdqLeqvf-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="pH / Salinité du sol&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="20" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-6" parent="s3k5LqJZHsPbDdqLeqvf-2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Vent / Ensoleillement&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="180" x="20" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-7" parent="s3k5LqJZHsPbDdqLeqvf-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="Microcontrôleur ESP32" vertex="1">
+          <mxGeometry height="60" width="200" x="30" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-8" parent="s3k5LqJZHsPbDdqLeqvf-1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;html=1;" value="Alimentation&lt;br&gt;Batterie + Panneau solaire" vertex="1">
+          <mxGeometry height="50" width="200" x="30" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-2" edge="1" parent="s3k5LqJZHsPbDdqLeqvf-1" source="s3k5LqJZHsPbDdqLeqvf-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.705;entryY=1.023;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" x="0.0565" as="geometry">
+            <mxPoint x="129.3" y="416.82000000000005" as="sourcePoint" />
+            <mxPoint x="130.7" y="379.9999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-13" edge="1" parent="s3k5LqJZHsPbDdqLeqvf-1" source="s3k5LqJZHsPbDdqLeqvf-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="s3k5LqJZHsPbDdqLeqvf-7" value="">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint x="110" y="300" as="sourcePoint" />
+            <mxPoint x="110" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-11" parent="1" style="swimlane;startSize=40;fillColor=#e8f4f8;strokeColor=#666666;fontStyle=1;html=1;whiteSpace=wrap;" value="2. TRANSMISSION&amp;nbsp;" vertex="1">
+          <mxGeometry height="720" width="260" x="320" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-12" parent="s3k5LqJZHsPbDdqLeqvf-11" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Passerelle LoRaWAN" vertex="1">
+          <mxGeometry height="60" width="200" x="30" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-13" parent="s3k5LqJZHsPbDdqLeqvf-11" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Broker MQTT" vertex="1">
+          <mxGeometry height="60" width="200" x="30" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-14" edge="1" parent="s3k5LqJZHsPbDdqLeqvf-11" source="s3k5LqJZHsPbDdqLeqvf-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-13" value="MQTT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-15" edge="1" parent="1" source="s3k5LqJZHsPbDdqLeqvf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-12" value="LoRaWAN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-16" parent="1" style="swimlane;startSize=40;fillColor=#fff0e6;strokeColor=#666666;fontStyle=1;html=1;whiteSpace=wrap;" value="3. STOCKAGE" vertex="1">
+          <mxGeometry height="720" width="260" x="620" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-17" parent="s3k5LqJZHsPbDdqLeqvf-16" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="Base de données MySQL:&lt;br&gt;Mesures capteurs, infos parcelles et historique" vertex="1">
+          <mxGeometry height="110" width="200" x="30" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-18" edge="1" parent="1" source="s3k5LqJZHsPbDdqLeqvf-13" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-17" value="Sauvegarde données">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-19" parent="1" style="swimlane;startSize=40;fillColor=#e8f5e9;strokeColor=#666666;fontStyle=1;html=1;whiteSpace=wrap;" value="4. TRAITEMENT" vertex="1">
+          <mxGeometry height="720" width="260" x="920" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-20" parent="s3k5LqJZHsPbDdqLeqvf-19" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="API Open-Meteo" vertex="1">
+          <mxGeometry height="90" width="200" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-21" parent="s3k5LqJZHsPbDdqLeqvf-19" style="swimlane;startSize=30;fillColor=#ffffff;strokeColor=light-dark(#82B366,#CC99FF);rounded=1;html=1;" value="Serveur Python" vertex="1">
+          <mxGeometry height="290" width="220" x="20" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-22" parent="s3k5LqJZHsPbDdqLeqvf-21" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;rounded=1;roundedPerimeter=1;" value="1. Agrégation des données" vertex="1">
+          <mxGeometry height="60" width="180" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-23" parent="s3k5LqJZHsPbDdqLeqvf-21" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;roundedPerimeter=1;" value="2. Arbre de décision (Prédiction)" vertex="1">
+          <mxGeometry height="80" width="180" x="20" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-11" edge="1" parent="s3k5LqJZHsPbDdqLeqvf-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s3k5LqJZHsPbDdqLeqvf-23" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="110" y="100" as="sourcePoint" />
+            <mxPoint x="110" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-27" edge="1" parent="s3k5LqJZHsPbDdqLeqvf-19" source="s3k5LqJZHsPbDdqLeqvf-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-21" value="Données météo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-28" edge="1" parent="1" source="s3k5LqJZHsPbDdqLeqvf-17" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-21" value="Lecture données">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-29" parent="1" style="swimlane;startSize=40;fillColor=#fce4ec;strokeColor=#666666;fontStyle=1;html=1;whiteSpace=wrap;" value="5. EXPLOITATION" vertex="1">
+          <mxGeometry height="720" width="260" x="1220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-30" parent="s3k5LqJZHsPbDdqLeqvf-29" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;rounded=1;roundedPerimeter=1;" value="Application Web / Mobile (Suivi des mesures et validation arrosage)" vertex="1">
+          <mxGeometry height="90" width="200" x="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-31" parent="s3k5LqJZHsPbDdqLeqvf-29" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;" value="Électrovanne d&#39;irrigation" vertex="1">
+          <mxGeometry height="80" width="200" x="20" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-32" edge="1" parent="1" source="s3k5LqJZHsPbDdqLeqvf-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=classic;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-30" value="Affichage / Contrôle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#FF8C00;strokeWidth=2;dashed=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s3k5LqJZHsPbDdqLeqvf-31" value="Commande ON/OFF">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="530" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3k5LqJZHsPbDdqLeqvf-34" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontStyle=1;" value="Légende:&amp;nbsp;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;Flux de données:&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;Commande de l&#39;électrovanne (ouverture / fermeture):&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 9px; font-weight: normal;&quot;&gt;Alimentation électrique:&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="120" x="10" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#1565C0;strokeWidth=2;defaultLabelBackgroundColor=page;labelPadding=0 4;sourcePerimeterSpacing=0;fixedPointSpacing=1;startSize=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="776" as="sourcePoint" />
+            <mxPoint x="118" y="776" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="110" y="805" as="sourcePoint" />
+            <mxPoint x="140" y="805" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gyADDg5kV_0VCpa6ZTI5-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;strokeColor=#FF8C00;strokeWidth=2;dashed=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="791" as="sourcePoint" />
+            <mxPoint x="260" y="791" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
